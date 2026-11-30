@@ -1,1 +1,269 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alankriti Mehra | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 9%;
+    background: #111827;
+    position: sticky;
+    top: 0;
+}
+
+nav h2 { color: #a78bfa; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover { color: #a78bfa; }
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    color: white;
+}
+
+.hero h1 span { color: #a78bfa; }
+
+.hero p {
+    max-width: 650px;
+    color: #b8c0d0;
+    margin: 18px 0;
+}
+
+.tag {
+    color: #a78bfa;
+    letter-spacing: 2px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 22px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    margin: 12px 10px 0 0;
+}
+
+h2.section-title {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #c4b5fd;
+}
+
+.card {
+    background: #151e30;
+    padding: 25px;
+    border: 1px solid #29354a;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.card h3 { color: #c4b5fd; margin-bottom: 8px; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #25213f;
+    color: #d8ccff;
+    padding: 9px 15px;
+    margin: 6px;
+    border-radius: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #111827;
+    color: #9ca3af;
+}
+
+a { color: #c4b5fd; }
+
+@media(max-width: 600px) {
+    nav { flex-direction: column; gap: 12px; }
+    nav a { margin: 5px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Alankriti.</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <p class="tag">HELLO, WORLD! I'M</p>
+    <h1>Alankriti <span>Mehra.</span></h1>
+    <h3>Data Analytics | Data Engineering | AI & ML</h3>
+    <p>
+        MCA student at PES University, passionate about data,
+        cloud technologies, machine learning and building
+        meaningful technology solutions.
+    </p>
+    <div>
+        <a class="btn" href="#projects">Explore My Work</a>
+        <a class="btn" href="https://github.com/alankritimehra">GitHub Profile</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        I am a postgraduate student pursuing MCA at PES University,
+        Bengaluru, with a background in Computer Applications
+        specializing in Artificial Intelligence and Machine Learning.
+
+        I enjoy exploring data engineering, cloud computing,
+        generative AI and machine learning. I love learning
+        new technologies and turning ideas into practical projects.
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+        <h3>Master of Computer Applications (MCA)</h3>
+        <p>PES University, Bengaluru</p>
+        <p>2026 – Present | Data Analytics</p>
+    </div>
+    <div class="card">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>Banasthali Vidyapith, Rajasthan</p>
+        <p>Specialization: Artificial Intelligence & Machine Learning</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="card skills">
+        <span>Python</span>
+        <span>C</span>
+        <span>SQL</span>
+        <span>PostgreSQL</span>
+        <span>Apache Spark</span>
+        <span>Apache Cassandra</span>
+        <span>Microsoft Azure</span>
+        <span>Azure Data Factory</span>
+        <span>Azure Synapse</span>
+        <span>Machine Learning</span>
+        <span>PyTorch</span>
+        <span>Hugging Face</span>
+        <span>LangChain</span>
+        <span>RAG</span>
+        <span>Git & GitHub</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Qwen LoRA Fine-Tuning</h3>
+            <p>
+                Fine-tuned Qwen2.5-3B-Instruct using LoRA,
+                reward functions and GRPO for a reasoning task.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Emotion Detection System</h3>
+            <p>
+                NLP-based emotion classification using
+                transformer models including BERT and DeBERTa.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Azure Data Engineering</h3>
+            <p>
+                Data engineering projects using Azure Data Lake,
+                Azure Data Factory and Synapse Analytics.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Seminar Hall Booking System</h3>
+            <p>
+                Python-based booking management system with
+                hall searching and booking conflict validation.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <div class="card">
+        <p>Email: <a href="mailto:alankritimehra21@gmail.com">
+            alankritimehra21@gmail.com</a></p>
+
+        <p>LinkedIn:
+            <a href="https://www.linkedin.com/in/alankriti-mehra-02a07528b/">
+            Connect with me</a>
+        </p>
+
+        <p>GitHub:
+            <a href="https://github.com/alankritimehra">
+            View my repositories</a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>Designed & Built by Alankriti Mehra</p>
+    <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
